@@ -1,8 +1,10 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/dk.xml.gz"
-#EXTINF:-1 tvg-id="692ec3a76f84242a60f75f59" tvg-name="Reality Awards" tvg-logo="https://images.pluto.tv/channels/692ec3a76f84242a60f75f59/colorLogoPNG_1766133823688.png",Reality Awards
-https://jmp2.uk/plu-692ec3a76f84242a60f75f59.m3u8
+#EXTINF:-1 tvg-id="6525426e81f942000833d131" tvg-name="Andersens Julehemmelighed" tvg-logo="https://images.pluto.tv/channels/6525426e81f942000833d131/colorLogoPNG.png",Andersens Julehemmelighed
+https://jmp2.uk/plu-6525426e81f942000833d131.m3u8
 #EXTINF:-1 tvg-id="69256bd7db5cc2f81d8a1a08" tvg-name="Til julefrokost hos r8Dio" tvg-logo="https://images.pluto.tv/channels/69256bd7db5cc2f81d8a1a08/colorLogoPNG_1764256965972.png",Til julefrokost hos r8Dio
 https://jmp2.uk/plu-69256bd7db5cc2f81d8a1a08.m3u8
+#EXTINF:-1 tvg-id="692ec3a76f84242a60f75f59" tvg-name="Reality Awards" tvg-logo="https://images.pluto.tv/channels/692ec3a76f84242a60f75f59/colorLogoPNG_1766133823688.png",Reality Awards
+https://jmp2.uk/plu-692ec3a76f84242a60f75f59.m3u8
 #EXTINF:-1 tvg-id="6ab5218167b298a0f0cf6dbc" tvg-name="BBC Lifestyle" tvg-logo="https://images.pluto.tv/channels/6ab5218167b298a0f0cf6dbc/colorLogoPNG_1790255737321.png",BBC Lifestyle
 https://jmp2.uk/plu-6ab5218167b298a0f0cf6dbc.m3u8
 #EXTINF:-1 tvg-id="6ab51f266d05845d59fa159b" tvg-name="BBC Earth" tvg-logo="https://images.pluto.tv/channels/6ab51f266d05845d59fa159b/colorLogoPNG_1790255034376.png",BBC Earth
@@ -17,8 +19,6 @@ https://jmp2.uk/plu-63e3b25bc111bc0008ef4b94.m3u8
 https://jmp2.uk/plu-62790dc1c733e8000733ba4d.m3u8
 #EXTINF:-1 tvg-id="62bed8cc511d4b00070eaecb" tvg-name="Masterchef Jul" tvg-logo="https://images.pluto.tv/channels/62bed8cc511d4b00070eaecb/colorLogoPNG.png",Masterchef Jul
 https://jmp2.uk/plu-62bed8cc511d4b00070eaecb.m3u8
-#EXTINF:-1 tvg-id="6525426e81f942000833d131" tvg-name="Andersens Julehemmelighed" tvg-logo="https://images.pluto.tv/channels/6525426e81f942000833d131/colorLogoPNG.png",Andersens Julehemmelighed
-https://jmp2.uk/plu-6525426e81f942000833d131.m3u8
 #EXTINF:-1 tvg-id="68de9223fae18f8db6066285" tvg-name="Pluto TV De bedste julespecials" tvg-logo="https://images.pluto.tv/channels/68de9223fae18f8db6066285/colorLogoPNG_1762527555769.png",Pluto TV De bedste julespecials
 https://jmp2.uk/plu-68de9223fae18f8db6066285.m3u8
 #EXTINF:-1 tvg-id="63048147b09fd60007847a08" tvg-name="Merry Christmas from Viafree" tvg-logo="https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png",Merry Christmas from Viafree
